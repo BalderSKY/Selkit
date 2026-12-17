@@ -43,6 +43,7 @@
 ║                                                                                    │ 分组  3                 ║
 ║                                                                                    │ 页码  —                 ║
 ╚═▓▒░ SELKIT · cyberspace model selector ░▒▓═════════════════════════════════════════╧═════════════════════════╝
+```
 
 **符号**：`◉` = 当前模型 · `▸` = 光标 · `◈` = 支持推理 · `◆` = 支持图片
 
@@ -76,7 +77,7 @@
 ## 安装
 
 ```bash
-pi install git:github.com/xtshhhhh/Selkit
+pi install git:github.com/BalderSKY/Selkit
 ```
 
 或本地试用：
@@ -88,7 +89,7 @@ pi install /path/to/Selkit
 只试一次、不写进配置：
 
 ```bash
-pi -e git:github.com/xtshhhhh/Selkit
+pi -e git:github.com/BalderSKY/Selkit
 ```
 
 ## 前置条件
